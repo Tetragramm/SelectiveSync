@@ -29,7 +29,7 @@ When you **uncheck** a downloaded item, SelectiveSync:
 ## Requirements
 
 - Android 10 (API 29) or higher
-- [Syncthing for Android](https://github.com/syncthing/syncthing-android) installed and running
+- [Syncthing-Fork](https://github.com/researchxxl/syncthing-android) installed and running
 - Syncthing configured with at least one folder whose top-level subdirectories are the items you want to selectively sync (e.g. one folder per audiobook)
 
 ## Setup
