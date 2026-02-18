@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+
+    <!--
+        Two downward arrows. Left = blocked (dim + red slash). Right = allowed (bright white).
+        Arrow geometry: shaft 12px wide, arrowhead 24px wide.
+        Both arrows share the same shape, offset 36px apart (centered at x=36 and x=72).
+        Safe zone: 18–90 on each axis.
+    -->
+
+    <!-- Left arrow (blocked) — dimmed white -->
+    <path
+        android:pathData="M 30,28 L 42,28 L 42,62 L 48,62 L 36,82 L 24,62 L 30,62 Z"
+        android:fillColor="#FFFFFF"
+        android:fillAlpha="0.35" />
+
+    <!-- Slash over the left arrow — red, "/" direction (lower-left to upper-right) -->
+    <path
+        android:pathData="M 20,84 L 52,22"
+        android:strokeColor="#FF5252"
+        android:strokeWidth="8"
+        android:strokeLineCap="round"
+        android:fillColor="#00000000" />
+
+    <!-- Right arrow (allowed/syncing) — solid white -->
+    <path
+        android:pathData="M 66,28 L 78,28 L 78,62 L 84,62 L 72,82 L 60,62 L 66,62 Z"
+        android:fillColor="#FFFFFF" />
+
+</vector>
